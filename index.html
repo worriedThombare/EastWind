@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1d1d1d">
+<title>East Wind</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<script>
+// Opened from the home screen icon: go straight to the app.
+// Opened in a normal tab: stay here so the icon can be installed.
+const APP = 'https://claude.ai/artifact/CRQT5K8MBG41gqVYtrbH8h';
+if (location.search === '?go' || matchMedia('(display-mode: standalone)').matches) location.replace(APP);
+</script>
+<style>
+body{margin:0;min-height:100vh;display:grid;place-content:center;justify-items:center;gap:16px;padding:24px;box-sizing:border-box;background:#1d1d1d;color:#ece8e1;font:16px/1.5 system-ui,sans-serif;text-align:center}
+img{width:112px;height:112px;border-radius:28px}
+h1{font-size:32px;font-weight:400;margin:0}
+p{margin:0;color:#a5a5a5;max-width:19em}
+a{margin-top:8px;padding:12px 24px;border-radius:24px;background:#ece8e1;color:#1d1d1d;text-decoration:none;font-weight:500}
+</style>
+</head>
+<body>
+<img src="icon-192.png" alt="">
+<h1>East Wind</h1>
+<p>In Chrome, tap ⋮, then Add to Home screen, then Install.</p>
+<a href="https://claude.ai/artifact/CRQT5K8MBG41gqVYtrbH8h">Open East Wind</a>
+</body>
+</html>
